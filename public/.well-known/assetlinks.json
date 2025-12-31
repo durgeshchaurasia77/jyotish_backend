@@ -1,0 +1,26 @@
+[
+    {
+      "relation": [
+        "delegate_permission/common.handle_all_urls"
+      ],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.jyotishastro.jytish_astro",
+        "sha256_cert_fingerprints": [
+          "8B:7E:D3:3B:2E:E7:5C:51:F2:87:26:5B:8D:37:B2:71:10:3D:9B:45:CB:F8:0F:E2:69:E3:77:78:00:D3:B4:43"
+        ]
+      }
+    },
+    {
+      "relation": [
+        "delegate_permission/common.handle_all_urls"
+      ],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.jyotishrahsayacustomer.jyotish_rahsaya",
+        "sha256_cert_fingerprints": [
+          "C7:00:E6:AA:7E:4E:7C:4C:51:E7:34:C7:8C:A0:44:90:77:43:78:AD:B5:A0:B7:B5:8F:2A:B1:8C:FE:79:D3:38"
+        ]
+      }
+    }
+  ]

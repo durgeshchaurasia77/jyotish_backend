@@ -1,0 +1,39 @@
+{
+    "poppins": {
+        "100_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_100_italic_42d69a6b635f5fb57f117605baf43f30",
+        "200_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_200_italic_31d2a95a2d43fbaa7119b509e4c3f049",
+        "300_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_300_italic_571ff6151d2abcfb28f4ad285924f624",
+        "italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_italic_11677d11ae3d58aa7603b629f870be1a",
+        "500_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_500_italic_00e8237606ffe9e7756869f84f5ebcf9",
+        "600_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_600_italic_14a3b5633f09679886d6b33558575f6b",
+        "bold_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_bold_italic_bc75910dd57932b3bbc151afb8214e1a",
+        "800_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_800_italic_01c04385ee2f53a64c1c4dac31763d96",
+        "900_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_900_italic_82e277104276ebb937a63ced103212bb",
+        "200": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_200_29c21409adf3b4e76b3768139f66aeb3",
+        "300": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_300_6803ad4fe8fecdbaeff0adce8839c330",
+        "normal": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_normal_c6711d47669d7317aa5bfeda9f1dded3",
+        "500": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_500_a8989f7b44a711b1b2ef07347b37ec13",
+        "600": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_600_8766355d2de6e5a80a8dfebc31aeaedf",
+        "bold": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_bold_e65267788fadc7206923de221454a2be",
+        "800": "poppins_800_4d213da9acc5f38b6643dc0986e0c1d6",
+        "900": "\/var\/www\/html\/jyotish\/storage\/fonts\/poppins_900_f8f9da2604e054678b987e8c9b1551c0"
+    },
+    "nunito": {
+        "200_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_200_italic_e282cb93b4c55dd2d1284a7f9c6fbd75",
+        "300_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_300_italic_b8d95eaf73ab92ac6d3060d261ab2e0d",
+        "italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_italic_5fe7b2d7ac50b512af784a3f9724f191",
+        "500_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_500_italic_dda5e13fcb4a1f6640fe72f3fe62d8c7",
+        "600_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_600_italic_099037d22e528e6f98fcef5ac375847c",
+        "bold_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_bold_italic_e4356ce9e6795998e623496cc70ee97a",
+        "800_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_800_italic_4647804444db8902fd28c42a2fb1913e",
+        "900_italic": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_900_italic_c5fb7f78f7398bdc3f3e81c0295976ef",
+        "200": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_200_cde2f665b1b6cbcbdbc8d16d0a0aa08d",
+        "300": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_300_bfd94c1033fecd0c4a3be042eab86b5d",
+        "normal": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_normal_1e374512694e51258bf5601bd1be6f11",
+        "500": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_500_f0ae4b3ebfbc26faebd7e17db5b3dcbc",
+        "600": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_600_b6af01d9f9c3b302f0624f24ae878d98",
+        "bold": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_bold_b4025b55e658347c308354a0365c7567",
+        "800": "\/var\/www\/html\/jyotish\/storage\/fonts\/nunito_800_75206ccf0a1cbc36e44617a324e62bdb",
+        "900": "nunito_900_21f904bc1008b98c212753c82209659d"
+    }
+}
